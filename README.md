@@ -2,7 +2,7 @@
 
 ## L&M Supabase connection
 
-The frontend uses `supabase-config.js` with project URL `https://kkyuwwsrkknywacbenfz.supabase.co`. Set `publishableKey` to this project's publishable or legacy anon key. Never use a secret or service-role key in the frontend. The L&M public key is configured; the copied Caishen key has been removed.
+The frontend uses `supabase-config.js` with project URL `https://kkyuwwsrkknywacbenfz.supabase.co`. Set `publishableKey` to this project's publishable or legacy anon key. Never use a secret or service-role key in the frontend. The L&M public key is configured; the copied source-project key has been removed.
 
 All 40 migrations are applied in L&M and `manage-account` is deployed. Verified on 2026-12-21: all 27 business tables are empty, no auth users exist, RLS is enabled on every business table, and `needs_initial_admin()` returns true. Open the app to create the first L&M administrator.
 

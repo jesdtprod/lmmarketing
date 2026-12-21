@@ -528,7 +528,7 @@ function getReportDocumentHtml_(htmlContent, title = 'Report', isExport = false)
       font-size: 9.5px;
       font-weight: 800;
       letter-spacing: 0.8px;
-      color: #0066f5;
+      color: #c90012;
       text-transform: uppercase;
       display: block;
       margin-bottom: 2px;
@@ -610,7 +610,7 @@ function getReportDocumentHtml_(htmlContent, title = 'Report', isExport = false)
     .report-kpi-card .kpi-val.text-success { color: #059669; }
     .report-kpi-card .kpi-val.text-amber { color: #d97706; }
     .report-kpi-card .kpi-val.text-discount { color: #dc2626; }
-    .report-kpi-card .kpi-val.text-cyan { color: #0284c7; }
+    .report-kpi-card .kpi-val.text-cyan { color: #b30010; }
     .report-kpi-card .kpi-sub { font-size: 8.5px; color: #94a3b8; line-height: 1.1; }
     .report-section-title-wrap {
       display: flex;
@@ -684,7 +684,7 @@ function getReportDocumentHtml_(htmlContent, title = 'Report', isExport = false)
     .tx-payment-tag.is-credit { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
     .tx-head-right { text-align: right; }
     .tx-total-label { font-size: 8.5px; color: #64748b; text-transform: uppercase; display: block; line-height: 1; }
-    .tx-total-amount { font-size: 13px; font-weight: 800; color: #0066f5; line-height: 1.1; }
+    .tx-total-amount { font-size: 13px; font-weight: 800; color: #c90012; line-height: 1.1; }
     .report-tx-items-wrap { padding: 3px 12px; }
     .report-items-table { width: 100%; border-collapse: collapse; font-size: 10.5px; }
     .report-items-table th {
@@ -838,7 +838,7 @@ function getReportDocumentHtml_(htmlContent, title = 'Report', isExport = false)
       font-size: 12.5px;
     }
     .grand-total-val {
-      color: #0066f5;
+      color: #c90012;
       font-size: 15px;
       font-weight: 800;
       white-space: nowrap;
@@ -5251,7 +5251,7 @@ function generateQuarantinePdf() {
 
   const groups = [
     { key: 'restocked', title: 'Restocked to Available Inventory', items: restocked, units: restockedUnits, status: 'Restocked', color: '#10b981', bg: '#ecfdf5', text: '#059669' },
-    { key: 'supplier_return', title: 'Returned to Supplier / Source Branch', items: supplierReturn, units: supplierReturnUnits, status: 'Supplier Return', color: '#0284c7', bg: '#f0f9ff', text: '#0284c7' },
+    { key: 'supplier_return', title: 'Returned to Supplier / Source Branch', items: supplierReturn, units: supplierReturnUnits, status: 'Supplier Return', color: '#b30010', bg: '#f0f9ff', text: '#b30010' },
     { key: 'disposed', title: 'Disposed / Scrapped Items', items: disposed, units: disposedUnits, status: 'Disposed', color: '#e11d48', bg: '#fff1f2', text: '#e11d48' },
     { key: 'quarantine', title: 'Pending Inspection (Holding Area)', items: pending, units: data.pendingUnits, status: 'In Inspection', color: '#d97706', bg: '#fffbeb', text: '#d97706' },
   ].filter((g) => g.items.length > 0);

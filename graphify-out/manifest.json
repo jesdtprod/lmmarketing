@@ -18,9 +18,9 @@
     "semantic_hash": "85060dd50c382cc8aa0c77b96f7f5760"
   },
   "app.js": {
-    "mtime": 1797837181.2633495,
-    "seen": 1797837190.3755229,
-    "ast_hash": "538a65f4146e785523a1c51e34e2e29b",
+    "mtime": 1797838199.5376463,
+    "seen": 1797838252.6965628,
+    "ast_hash": "632c5396801bdd8431a203effec35094",
     "semantic_hash": ""
   },
   "deno.json": {
@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "service-worker.js": {
-    "mtime": 1797837153.5254838,
-    "seen": 1797837190.3755229,
-    "ast_hash": "277fb04b5b701ce7c634083545091541",
+    "mtime": 1797838161.8442822,
+    "seen": 1797838252.6965628,
+    "ast_hash": "35537275a50269ca897349a58f264e91",
     "semantic_hash": ""
   },
   "supabase-config.js": {
@@ -270,9 +270,9 @@
     "semantic_hash": "21ceb6533048be51308e69e7b74a35cf"
   },
   "README.md": {
-    "mtime": 1797838016.0744739,
-    "seen": 1797838019.865719,
-    "ast_hash": "fa1eb9b70980660f24e10646be769e64",
+    "mtime": 1797838161.8457632,
+    "seen": 1797838252.6995637,
+    "ast_hash": "b550416615fe4658ebb49dd3449b6ca4",
     "semantic_hash": ""
   },
   "TASKS.md": {
@@ -282,9 +282,9 @@
     "semantic_hash": ""
   },
   "docs/OPERATIONS.md": {
-    "mtime": 1797838016.0754719,
-    "seen": 1797838019.865719,
-    "ast_hash": "59fb4876e1dc7d07004e4854cbc62373",
+    "mtime": 1797838161.8467746,
+    "seen": 1797838252.6995637,
+    "ast_hash": "014a6d77a62e7114125db7956c3a2e38",
     "semantic_hash": ""
   },
   ".codex/skills/graphify/SKILL.md": {
@@ -342,15 +342,15 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1797837153.490488,
-    "seen": 1797837190.3785226,
-    "ast_hash": "6579cca21af1fd70b3dc9a87633f6b48",
+    "mtime": 1797838161.828328,
+    "seen": 1797838252.6995637,
+    "ast_hash": "9d0e85d5b45fc471628ae47a1b1297f5",
     "semantic_hash": ""
   },
   "report.html": {
-    "mtime": 1797837280.500069,
-    "seen": 1797837300.8531864,
-    "ast_hash": "9dc6b3c2a223d3e86c7077a51c348921",
+    "mtime": 1797838161.812328,
+    "seen": 1797838252.6995637,
+    "ast_hash": "0f7577879a55a38660f0cdda44f29465",
     "semantic_hash": ""
   },
   "favicon.svg": {

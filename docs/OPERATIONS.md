@@ -36,7 +36,7 @@ Keep the access token outside the repository, such as in a secure local environm
 
 ## Fresh L&M Marketing Setup
 
-Target only project `kkyuwwsrkknywacbenfz`. Apply the existing migration files to an empty project; do not restore a Caishen backup or import its users or operational records. Do not run `clear_operational_data()` as part of installation.
+Target only project `kkyuwwsrkknywacbenfz`. Apply the existing migration files to an empty project; do not restore a source-business backup or import its users or operational records. Do not run `clear_operational_data()` as part of installation.
 
 1. Sign the CLI into a Supabase account that can access the L&M project (`npx supabase login`).
 2. Confirm that the target has no existing business tables or records before applying migrations.
