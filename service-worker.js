@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ce-pos-shell-v1';
+const CACHE_NAME = 'lmm-pos-shell-v1';
 const APP_SHELL = [
   './',
   './index.html',
@@ -8,7 +8,7 @@ const APP_SHELL = [
   './supabase-config.js',
   './favicon.svg',
   './favicon.ico',
-  './assets/ce-logo.png',
+  './assets/lmm-logo.png',
   './manifest.webmanifest'
 ];
 

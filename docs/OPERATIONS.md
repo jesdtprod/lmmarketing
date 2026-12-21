@@ -27,9 +27,22 @@
 When Supabase CLI access is configured for the project, replace manual SQL Editor deployment with:
 
 ```powershell
-supabase link --project-ref ozpwabhqbxdanayqniyo
-supabase db push
-supabase functions deploy manage-account --no-verify-jwt
+supabase db push --remote=kkyuwwsrkknywacbenfz --dry-run
+supabase db push --remote=kkyuwwsrkknywacbenfz
+supabase functions deploy manage-account --remote=kkyuwwsrkknywacbenfz --no-verify-jwt
 ```
 
 Keep the access token outside the repository, such as in a secure local environment variable or CI secret.
+
+## Fresh L&M Marketing Setup
+
+Target only project `kkyuwwsrkknywacbenfz`. Apply the existing migration files to an empty project; do not restore a Caishen backup or import its users or operational records. Do not run `clear_operational_data()` as part of installation.
+
+1. Sign the CLI into a Supabase account that can access the L&M project (`npx supabase login`).
+2. Confirm that the target has no existing business tables or records before applying migrations.
+3. Run the dry run and deployment commands above. If this network cannot reach the direct IPv6 database endpoint, use the project's **Connect > Session pooler** connection details through a secure local environment; keep passwords outside repository files and command history.
+4. Deploy `manage-account`, and add the L&M public publishable or anon key to `supabase-config.js`.
+5. Verify the tables, functions and RLS policies exist; confirm there are no business records or profiles, and that `needs_initial_admin()` returns true.
+6. Open the app to create a new L&M administrator and main branch. Verify sign-in, branch creation and an empty inventory before beginning business use.
+
+Verified 2026-12-21: CLI access works for L&M; all 40 migration versions match the remote database. All 27 public business tables and auth users are empty; every public business table has RLS enabled. `manage-account` is deployed, the anonymous setup RPC returns true, and the account endpoint rejects unauthenticated requests with HTTP 401. The L&M public key is configured in the frontend. Browser verification remains unavailable.

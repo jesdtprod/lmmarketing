@@ -1,25 +1,25 @@
-# Graph Report - caishen-web  (2026-10-18)
+# Graph Report - lmmarketing  (2026-12-21)
 
 ## Corpus Check
-- 65 files · ~103,623 words
+- 65 files · ~120,816 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 12 file(s) not represented in the graph (top: (none) 3, .css 3, .graphify-bak 1)
+- Unclassified: 13 file(s) not represented in the graph (top: (none) 4, .css 3, .graphify-bak 1)
 
 ## Summary
-- 315 nodes · 741 edges · 27 communities (20 shown, 7 thin omitted)
+- 314 nodes · 740 edges · 27 communities (20 shown, 7 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 23 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f382e66e`
+- Built from commit: `8c37d2cc`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - app.js
-- setView
+- initCustomDatePickers
 - initCustomDropdowns
-- buildSalesPdfReport_
+- setView
 - showToast
 - FR Merchandise POS
 - Review Focus
@@ -77,19 +77,19 @@
 
 ### Community 0 - "app.js"
 Cohesion: 0.03
-Nodes (69): actionConfirmDialog, actionConfirmSubmitBtn, adminAccounts, allProducts, appShell, backdrop, bindQuarantineFilterChips_(), branches (+61 more)
+Nodes (68): actionConfirmDialog, actionConfirmSubmitBtn, adminAccounts, allProducts, appShell, backdrop, bindQuarantineFilterChips_(), branches (+60 more)
 
-### Community 1 - "setView"
-Cohesion: 0.42
-Nodes (10): ensureCreditsDateDefaults(), ensureDailyExpensesDateDefaults(), ensureDailySpotCashDateDefaults(), ensureQuarantineDateDefaults(), ensureSalesDateDefaults(), ensureTransfersDateDefaults(), formatDateInput(), setView() (+2 more)
+### Community 1 - "initCustomDatePickers"
+Cohesion: 0.67
+Nodes (3): closeDatePicker(), initCustomDatePickers(), openDatePicker()
 
 ### Community 2 - "initCustomDropdowns"
-Cohesion: 0.18
-Nodes (13): closeDatePicker(), closeDropdown(), initCustomDatePickers(), initCustomDropdowns(), initSidebarBranchSwitcher(), openDatePicker(), openDropdown(), openSaleCheckout() (+5 more)
+Cohesion: 0.32
+Nodes (8): closeDropdown(), initCustomDropdowns(), initSidebarBranchSwitcher(), openDropdown(), positionDropdownMenu(), repositionOpenDropdowns(), sortSelectOptionsAtoZ_(), updateCustomDropdown()
 
-### Community 3 - "buildSalesPdfReport_"
-Cohesion: 0.17
-Nodes (17): buildSalesPdfReport_(), exportSalesPdf(), formatTransferQuantity(), generateInventoryReportPdf(), generateQuarantinePdf(), generateSalesPdf(), getInventoryReportMovement(), getInventoryReportRows() (+9 more)
+### Community 3 - "setView"
+Cohesion: 0.13
+Nodes (27): buildSalesPdfReport_(), ensureCreditsDateDefaults(), ensureDailyExpensesDateDefaults(), ensureDailySpotCashDateDefaults(), ensureQuarantineDateDefaults(), ensureSalesDateDefaults(), ensureTransfersDateDefaults(), exportSalesPdf() (+19 more)
 
 ### Community 4 - "showToast"
 Cohesion: 0.14
@@ -108,8 +108,8 @@ Cohesion: 0.08
 Nodes (24): For /graphify add and --watch, For /graphify query, For the commit hook and native CLAUDE.md integration, For --update and --cluster-only, /graphify, Honesty Rules, Interpreter guard for subcommands, Part A - Structural extraction for code files (+16 more)
 
 ### Community 8 - "renderCart"
-Cohesion: 0.27
-Nodes (10): addToCart(), cartItemTotal(), displayedSellingPrice(), getCartPriceBreakdown(), hasSellingPriceOverride(), openProductPriceOverride(), renderCart(), saleSubtotal() (+2 more)
+Cohesion: 0.21
+Nodes (12): addToCart(), cartItemTotal(), displayedSellingPrice(), getCartPriceBreakdown(), hasSellingPriceOverride(), openProductPriceOverride(), openSaleCheckout(), renderCart() (+4 more)
 
 ### Community 9 - "index.ts"
 Cohesion: 0.40
@@ -156,8 +156,8 @@ Cohesion: 0.83
 Nodes (4): renderBranchSelector(), renderSidebarBranchMenu(), setActiveBranch(), updateActiveBranchLabels()
 
 ## Knowledge Gaps
-- **119 isolated node(s):** `supabaseClient`, `products`, `allProducts`, `branches`, `customers` (+114 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 145 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **118 isolated node(s):** `products`, `allProducts`, `branches`, `customers`, `transfers` (+113 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 144 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **7 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
@@ -166,11 +166,13 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `Task 2: Branch-scoped Daily Spot Cash UI` connect `Review Focus` to `showToast`, `escapeHtml`?**
   _High betweenness centrality (0.025) - this node is a cross-community bridge._
 - **Why does `renderDailySpotCash()` connect `escapeHtml` to `app.js`, `setView`, `showToast`, `Review Focus`?**
-  _High betweenness centrality (0.015) - this node is a cross-community bridge._
-- **What connects `supabaseClient`, `products`, `allProducts` to the rest of the system?**
-  _119 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.016) - this node is a cross-community bridge._
+- **What connects `products`, `allProducts`, `branches` to the rest of the system?**
+  _118 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `app.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.02702702702702703 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0273972602739726 - nodes in this community are weakly interconnected._
+- **Should `setView` be split into smaller, more focused modules?**
+  _Cohesion score 0.1282051282051282 - nodes in this community are weakly interconnected._
 - **Should `showToast` be split into smaller, more focused modules?**
   _Cohesion score 0.1422475106685633 - nodes in this community are weakly interconnected._
 - **Should `What You Must Do When Invoked` be split into smaller, more focused modules?**

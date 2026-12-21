@@ -1,8 +1,8 @@
 {
   "0": "app.js",
-  "1": "setView",
+  "1": "initCustomDatePickers",
   "2": "initCustomDropdowns",
-  "3": "buildSalesPdfReport_",
+  "3": "setView",
   "4": "showToast",
   "5": "FR Merchandise POS",
   "6": "Review Focus",

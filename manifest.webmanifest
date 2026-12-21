@@ -1,7 +1,7 @@
 {
-  "name": "Caishen Enterprises Operations POS",
-  "short_name": "CE POS",
-  "description": "Branch sales and inventory operations for Caishen Enterprises.",
+  "name": "L&M Marketing Operations POS",
+  "short_name": "L&M POS",
+  "description": "Branch sales and inventory operations for L&M Marketing.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -15,8 +15,8 @@
       "purpose": "any maskable"
     },
     {
-      "src": "assets/ce-logo.png",
-      "sizes": "512x512",
+      "src": "assets/lmm-logo.png",
+      "sizes": "1024x1024",
       "type": "image/png",
       "purpose": "any maskable"
     }

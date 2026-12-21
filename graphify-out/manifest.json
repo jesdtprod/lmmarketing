@@ -18,9 +18,9 @@
     "semantic_hash": "85060dd50c382cc8aa0c77b96f7f5760"
   },
   "app.js": {
-    "mtime": 1792334690.189712,
-    "seen": 1792334714.5978382,
-    "ast_hash": "7dc956eb37ad99f8a00eb6b43992b703",
+    "mtime": 1797837181.2633495,
+    "seen": 1797837190.3755229,
+    "ast_hash": "538a65f4146e785523a1c51e34e2e29b",
     "semantic_hash": ""
   },
   "deno.json": {
@@ -36,21 +36,21 @@
     "semantic_hash": ""
   },
   "service-worker.js": {
-    "mtime": 1791262577.7834,
-    "seen": 1791262597.9309204,
-    "ast_hash": "c15684fad9563b643cf32e6410097d16",
+    "mtime": 1797837153.5254838,
+    "seen": 1797837190.3755229,
+    "ast_hash": "277fb04b5b701ce7c634083545091541",
     "semantic_hash": ""
   },
   "supabase-config.js": {
-    "mtime": 1791262164.419227,
-    "seen": 1791262309.076355,
-    "ast_hash": "26c64986f28a34a296419c467c267806",
+    "mtime": 1797837894.7897265,
+    "seen": 1797838019.8637223,
+    "ast_hash": "8772f71ae7b6dce89e0fbf7b78234a3f",
     "semantic_hash": ""
   },
   "supabase/functions/manage-account/index.ts": {
-    "mtime": 1791262199.4756756,
-    "seen": 1791262309.076355,
-    "ast_hash": "52624235b7b3b71074180c96cd519d6f",
+    "mtime": 1797837153.5274816,
+    "seen": 1797837190.3755229,
+    "ast_hash": "80c9427733cff26729380e0f0ae67feb",
     "semantic_hash": ""
   },
   "supabase/migrations/20260915120000_initial_schema.sql": {
@@ -270,22 +270,22 @@
     "semantic_hash": "21ceb6533048be51308e69e7b74a35cf"
   },
   "README.md": {
-    "mtime": 1791262199.489392,
-    "seen": 1791262309.077921,
-    "ast_hash": "cd6dc211c9ef1d1aa6c1e8b0804e2fed",
+    "mtime": 1797838016.0744739,
+    "seen": 1797838019.865719,
+    "ast_hash": "fa1eb9b70980660f24e10646be769e64",
     "semantic_hash": ""
   },
   "TASKS.md": {
-    "mtime": 1791262199.5060623,
-    "seen": 1791262309.077921,
-    "ast_hash": "a5a4dcc57049fb4b1c50b197a551f3f4",
+    "mtime": 1797837153.5264816,
+    "seen": 1797837190.3775227,
+    "ast_hash": "53032009419a06eab4634a66a622ce32",
     "semantic_hash": ""
   },
   "docs/OPERATIONS.md": {
-    "mtime": 1789459219.5694318,
-    "seen": 1790560080.8434715,
-    "ast_hash": "2a85f3c62ea3f1e9e35612008294686b",
-    "semantic_hash": "2a85f3c62ea3f1e9e35612008294686b"
+    "mtime": 1797838016.0754719,
+    "seen": 1797838019.865719,
+    "ast_hash": "59fb4876e1dc7d07004e4854cbc62373",
+    "semantic_hash": ""
   },
   ".codex/skills/graphify/SKILL.md": {
     "mtime": 1790559423.3646033,
@@ -342,21 +342,21 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1792335157.540533,
-    "seen": 1792335161.3301563,
-    "ast_hash": "a197ad11808e62ea589c0d9eee2e99d7",
+    "mtime": 1797837153.490488,
+    "seen": 1797837190.3785226,
+    "ast_hash": "6579cca21af1fd70b3dc9a87633f6b48",
     "semantic_hash": ""
   },
   "report.html": {
-    "mtime": 1791262577.7648387,
-    "seen": 1791262597.9349346,
-    "ast_hash": "ef28204bf81176add6a374cff3fe2ff1",
+    "mtime": 1797837280.500069,
+    "seen": 1797837300.8531864,
+    "ast_hash": "9dc6b3c2a223d3e86c7077a51c348921",
     "semantic_hash": ""
   },
   "favicon.svg": {
-    "mtime": 1791262577.7259476,
-    "seen": 1791262597.9349346,
-    "ast_hash": "476bfecce6efc0738a0f0c6d016d1e09",
+    "mtime": 1797837154.0870671,
+    "seen": 1797837190.3785226,
+    "ast_hash": "1c95b5da0b63496422326d285e8e933f",
     "semantic_hash": ""
   },
   "docs/superpowers/specs/2026-09-29-daily-spot-cash-design.md": {
@@ -401,16 +401,16 @@
     "ast_hash": "",
     "semantic_hash": ""
   },
-  "assets/ce-logo.png": {
-    "mtime": 1788419092.6194005,
-    "seen": 1791262309.079445,
-    "ast_hash": "4c32816149bf0b496c2fb5cfafc0524f",
-    "semantic_hash": ""
-  },
   "scripts/check-branch-registration.mjs": {
     "mtime": 1792334744.1662166,
     "seen": 1792334767.2254725,
     "ast_hash": "382fca9e7d1f922c7608f5f03afe70e1",
+    "semantic_hash": ""
+  },
+  "assets/lmm-logo.png": {
+    "mtime": 1797836890.6442883,
+    "seen": 1797837190.3785226,
+    "ast_hash": "03cdf76a7178c23ec1f74a04f709a6b9",
     "semantic_hash": ""
   }
 }
