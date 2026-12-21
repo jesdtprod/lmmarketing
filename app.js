@@ -4244,7 +4244,7 @@ function renderDashboard() {
                   <strong class="dashboard-feed-title" title="${escapeHtml(transfer.productName || 'Transfer')}">${escapeHtml(transfer.productName || 'Transfer')}</strong>
                   <span class="dashboard-feed-sub">${escapeHtml(transfer.sourceBranchName)} &rarr; ${escapeHtml(transfer.destinationBranchName)} &bull; ${transfer.qty} ${escapeHtml(transfer.unit || 'unit')}</span>
                 </div>
-                <span class="stock-pill stock-quantity" style="${transfer.status === 'In Transit' ? 'background:rgba(0,102,245,0.18);color:#38bdf8;border-color:rgba(0,102,245,0.4);' : ''}">
+                <span class="stock-pill stock-quantity" style="${transfer.status === 'In Transit' ? 'background:rgba(201,0,18,0.18);color:#e2e3e5;border-color:rgba(201,0,18,0.4);' : ''}">
                   ${escapeHtml(transfer.status)}
                 </span>
               </div>

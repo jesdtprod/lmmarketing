@@ -18,9 +18,9 @@
     "semantic_hash": "85060dd50c382cc8aa0c77b96f7f5760"
   },
   "app.js": {
-    "mtime": 1797838199.5376463,
-    "seen": 1797838252.6965628,
-    "ast_hash": "632c5396801bdd8431a203effec35094",
+    "mtime": 1797838298.599794,
+    "seen": 1797838302.1483264,
+    "ast_hash": "ad46ffaf64793067648efe06efbc9c91",
     "semantic_hash": ""
   },
   "deno.json": {
