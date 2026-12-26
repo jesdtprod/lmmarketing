@@ -1,39 +1,43 @@
 /* ==========================================================================
-   L&M MARKETING POS - SHARED DESIGN SYSTEM (RED, BLACK & METALLIC SILVER)
+   L&M MARKETING POS - SHARED DESIGN SYSTEM (GOLD, NAVY & SILVER)
    ========================================================================== */
 
 :root {
-  --lm-primary: #c90012;
-  --lm-primary-rgb: 201, 0, 18;
+  --text-on-brand: #061321;
+  --lm-primary: #f2bd36;
+  --lm-primary-rgb: 242, 189, 54;
   --lm-silver: #e2e3e5;
   --lm-silver-rgb: 226, 227, 229;
-  /* L&M Charcoal Palette Canvas & Surfaces */
-  --bg-midnight: #0b0b0b;
-  --bg-obsidian: #131313;
-  --bg-card: #1b1b1b;
-  --bg-elevated: #242424;
-  --bg-hover: #2f2f2f;
-  --bg-input: #111111;
+  /* L&M Navy Palette Canvas & Surfaces */
+  --bg-midnight: #061321;
+  --bg-obsidian: #0b1b2c;
+  --bg-card: #102337;
+  --bg-elevated: #172e45;
+  --bg-hover: #203d57;
+  --bg-input: #091827;
+  --bg-header: #091827;
+  --bg-sidebar: #071421;
+  --bg-panel-header: #172e45;
 
   /* L&M Primary Colors (Shared across L&M Marketing controls) */
   --ce-blue: var(--lm-primary);
-  --ce-blue-hover: #ad0010;
-  --ce-blue-dark: #76000b;
+  --ce-blue-hover: #d9a526;
+  --ce-blue-dark: #8c650e;
   --ce-blue-light: #e2e3e5;
-  --ce-blue-gradient: linear-gradient(135deg, #ad0010 0%, #df0016 100%);
+  --ce-blue-gradient: linear-gradient(135deg, #d9a526 0%, #ffd568 100%);
   --ce-blue-glow: rgba(var(--lm-primary-rgb), 0.35);
   --ce-blue-glow-subtle: rgba(var(--lm-primary-rgb), 0.15);
 
   /* L&M Secondary Action Colors */
   --ce-green: var(--lm-primary);
-  --ce-green-hover: #ad0010;
-  --ce-green-light: #f04452;
-  --ce-green-gradient: linear-gradient(135deg, #ad0010 0%, #c90012 50%, #f04452 100%);
+  --ce-green-hover: #d9a526;
+  --ce-green-light: #ffe49a;
+  --ce-green-gradient: linear-gradient(135deg, #d9a526 0%, #f2bd36 50%, #ffe49a 100%);
   --ce-green-glow: rgba(var(--lm-primary-rgb), 0.35);
   --ce-green-glow-subtle: rgba(var(--lm-primary-rgb), 0.15);
 
   /* Duo Brand Gradient */
-  --ce-brand-gradient: linear-gradient(135deg, #76000b 0%, #c90012 55%, #e2e3e5 100%);
+  --ce-brand-gradient: linear-gradient(135deg, #8c650e 0%, #f2bd36 55%, #e2e3e5 100%);
 
   /* Backward Compatibility Aliases */
   --pepsi-blue: var(--ce-blue);
@@ -53,12 +57,12 @@
   /* Typography & Neutrals */
   --text-pure: #ffffff;
   --text-primary: #f5f5f5;
-  --text-secondary: #a3a3a3;
-  --text-muted: #737373;
+  --text-secondary: #a8b8c8;
+  --text-muted: #91a4b8;
 
   /* Borders & Dividers */
   --border-subtle: rgba(255, 255, 255, 0.08);
-  --border-card: rgba(55, 55, 55, 0.55);
+  --border-card: rgba(168, 184, 200, 0.16);
   --border-focus: var(--ce-blue);
   --border-green: rgba(var(--lm-primary-rgb), 0.4);
   --border-red: rgba(227, 41, 52, 0.4);
@@ -181,7 +185,7 @@ body {
   left: 15%;
   right: 15%;
   height: 2px;
-  background: linear-gradient(90deg, transparent 0%, #e2e3e5 30%, #c90012 70%, transparent 100%);
+  background: linear-gradient(90deg, transparent 0%, #e2e3e5 30%, #f2bd36 70%, transparent 100%);
   box-shadow: 0 0 12px rgba(var(--lm-primary-rgb), 0.8);
   pointer-events: none;
 }
@@ -318,7 +322,7 @@ body {
   position: absolute;
   inset: -6px;
   border-radius: 50%;
-  background: conic-gradient(from 0deg, transparent 0%, #c90012 35%, #e2e3e5 55%, #c90012 85%, transparent 100%);
+  background: conic-gradient(from 0deg, transparent 0%, #f2bd36 35%, #e2e3e5 55%, #f2bd36 85%, transparent 100%);
   animation: spinClockwise 1.8s linear infinite;
   filter: blur(3px);
   opacity: 0.85;
@@ -328,7 +332,7 @@ body {
   content: '';
   position: absolute;
   inset: 2px;
-  background: #0b0b0b;
+  background: #061321;
   border-radius: 50%;
 }
 
@@ -397,7 +401,7 @@ body {
   bottom: 0;
   width: 45%;
   border-radius: 100px;
-  background: linear-gradient(90deg, #c90012 0%, #e2e3e5 45%, #c90012 100%);
+  background: linear-gradient(90deg, #f2bd36 0%, #e2e3e5 45%, #f2bd36 100%);
   box-shadow: 0 0 12px rgba(var(--lm-primary-rgb), 0.7);
   animation: splashGlide 1.6s infinite cubic-bezier(0.45, 0, 0.55, 1);
 }
@@ -628,10 +632,10 @@ label:not(:has(.auth-input-icon)) > input,
   width: 100%;
   min-height: 44px;
   margin-top: 10px;
-  background: linear-gradient(135deg, #c90012 0%, #a6000f 100%);
+  background: linear-gradient(135deg, #f2bd36 0%, #c18d18 100%);
   border: 1px solid rgba(var(--lm-silver-rgb), 0.35);
   border-radius: 11px;
-  color: #ffffff;
+  color: var(--text-on-brand);
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.3px;
@@ -646,7 +650,7 @@ label:not(:has(.auth-input-icon)) > input,
 
 .auth-card .auth-submit-btn:hover:not(:disabled),
 .auth-card .button:hover:not(:disabled) {
-  background: linear-gradient(135deg, #df0016 0%, #b60010 100%);
+  background: linear-gradient(135deg, #ffd568 0%, #d9a526 100%);
   border-color: rgba(var(--lm-silver-rgb), 0.55);
   box-shadow: 0 8px 24px rgba(var(--lm-primary-rgb), 0.6), 0 0 12px rgba(var(--lm-silver-rgb), 0.35);
   transform: translateY(-1px);
@@ -778,7 +782,7 @@ body::after {
   height: 100vh;
   height: 100dvh;
   padding: 0;
-  background: linear-gradient(180deg, #121212 0%, #0c0c0c 100%);
+  background: var(--bg-sidebar);
   border-right: 1px solid var(--border-card);
   z-index: 20;
   box-shadow: 4px 0 24px rgba(0, 0, 0, 0.4);
@@ -967,7 +971,7 @@ body::after {
 }
 
 .nav-item.active {
-  color: var(--text-pure);
+  color: var(--text-on-brand);
   background: var(--pepsi-blue-gradient);
   box-shadow: 0 4px 16px var(--pepsi-blue-glow);
   font-weight: 700;
@@ -1011,7 +1015,7 @@ body::after {
   gap: 10px;
   width: 100%;
   padding: 8px 12px;
-  background: rgba(19, 19, 19, 0.75);
+  background: var(--bg-card);
   border: 1px solid rgba(55, 55, 55, 0.6);
   border-radius: 9px;
   cursor: pointer;
@@ -1124,7 +1128,7 @@ body::after {
   right: 0;
   max-height: 220px;
   overflow-y: auto;
-  background: rgba(19, 19, 19, 0.98);
+  background: var(--bg-elevated);
   backdrop-filter: blur(20px) saturate(180%);
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   border: 1px solid rgba(var(--lm-primary-rgb), 0.4);
@@ -1186,10 +1190,10 @@ body::after {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  background: rgba(19, 19, 19, 0.88);
+  background: var(--bg-header);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid var(--border-card);
+  border-bottom: 1px solid rgba(var(--lm-primary-rgb), 0.2);
   position: sticky;
   top: 0;
   z-index: 15;
@@ -1439,7 +1443,7 @@ body::after {
 
 /* Header Command Banner */
 .dashboard-header-banner {
-  background: linear-gradient(135deg, rgba(27, 27, 27, 0.85) 0%, rgba(17, 17, 17, 0.95) 100%);
+  background: var(--bg-panel-header);
   border: 1px solid var(--border-card);
   border-radius: 14px;
   padding: 20px 24px;
@@ -1522,7 +1526,7 @@ body::after {
 .dashboard-date-chip svg {
   width: 13px;
   height: 13px;
-  stroke: var(--pepsi-blue-light, #df0016);
+  stroke: var(--pepsi-blue-light, #ffd568);
 }
 
 .dashboard-main-title {
@@ -1596,7 +1600,7 @@ body::after {
 .dashboard-date-filter .dashboard-date-label svg {
   width: 14px;
   height: 14px;
-  stroke: var(--pepsi-blue-light, #df0016);
+  stroke: var(--pepsi-blue-light, #ffd568);
 }
 
 .dashboard-date-filter .custom-datepicker {
@@ -1729,7 +1733,7 @@ body::after {
   box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.75), 0 0 24px -4px rgba(var(--lm-primary-rgb), 0.25);
 }
 .dashboard-kpi-card.kpi-revenue::before {
-  background: linear-gradient(90deg, #ad0010, #e2e3e5);
+  background: linear-gradient(90deg, #d9a526, #e2e3e5);
 }
 
 .dashboard-kpi-card.kpi-cash:hover,
@@ -1976,7 +1980,7 @@ body::after {
 }
 
 .kpi-foot-link {
-  color: var(--pepsi-blue-light, #df0016);
+  color: var(--pepsi-blue-light, #ffd568);
   font-weight: 700;
   font-size: 11.5px;
   transition: transform var(--transition-fast), color var(--transition-fast);
@@ -2005,6 +2009,14 @@ body::after {
   flex-direction: column;
 }
 
+.dashboard-panel-head,
+.section-head,
+.modal-head {
+  background: var(--bg-panel-header);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
 .dashboard-panel-head {
   display: flex;
   align-items: center;
@@ -2027,7 +2039,7 @@ body::after {
   font-weight: 800;
   letter-spacing: 0.6px;
   text-transform: uppercase;
-  color: var(--pepsi-blue-light, #df0016);
+  color: var(--pepsi-blue-light, #ffd568);
 }
 
 .dashboard-panel h3 {
@@ -2041,7 +2053,7 @@ body::after {
 .dashboard-period-badge {
   font-size: 11.5px;
   font-weight: 700;
-  color: var(--pepsi-blue-light, #df0016);
+  color: var(--pepsi-blue-light, #ffd568);
   padding: 4px 10px;
   background: var(--bg-elevated);
   border: 1px solid var(--border-card);
@@ -2137,7 +2149,7 @@ body::after {
 }
 
 .sales-chart-col.is-today .sales-chart-track {
-  border-bottom-color: var(--pepsi-blue, #c90012);
+  border-bottom-color: var(--pepsi-blue, #f2bd36);
   box-shadow: none;
 }
 
@@ -2146,7 +2158,7 @@ body::after {
   max-width: 44px;
   min-height: 4px;
   border-radius: 8px 8px 0 0;
-  background: linear-gradient(180deg, #e2e3e5 0%, #c90012 100%);
+  background: linear-gradient(180deg, #e2e3e5 0%, #f2bd36 100%);
   box-shadow: 0 0 16px rgba(var(--lm-primary-rgb), 0.35);
   transition: height 0.4s var(--ease-inertia), filter var(--transition-fast), box-shadow var(--transition-fast);
   position: relative;
@@ -2166,7 +2178,7 @@ body::after {
 }
 
 .sales-chart-col.is-peak .sales-chart-bar {
-  background: linear-gradient(180deg, #e2e3e5 0%, #c90012 55%, #76000b 100%);
+  background: linear-gradient(180deg, #e2e3e5 0%, #f2bd36 55%, #8c650e 100%);
   box-shadow: 0 0 20px rgba(var(--lm-silver-rgb), 0.5);
 }
 
@@ -2211,8 +2223,8 @@ body::after {
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background: #c90012;
-  box-shadow: 0 0 6px #c90012;
+  background: #f2bd36;
+  box-shadow: 0 0 6px #f2bd36;
   display: inline-block;
 }
 
@@ -2222,7 +2234,7 @@ body::after {
   bottom: calc(100% + 10px);
   left: 50%;
   transform: translateX(-50%) translateY(6px);
-  background: #0b0b0b;
+  background: #061321;
   border: 1px solid rgba(var(--lm-primary-rgb), 0.4);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.75);
   border-radius: 8px;
@@ -2248,7 +2260,7 @@ body::after {
   transform: translateX(-50%);
   border-width: 5px 5px 0;
   border-style: solid;
-  border-color: #0b0b0b transparent transparent;
+  border-color: #061321 transparent transparent;
 }
 
 .sales-chart-tooltip .tooltip-date {
@@ -2428,7 +2440,7 @@ body::after {
 }
 
 .dashboard-progress-bar.rank-standard {
-  background: linear-gradient(90deg, #ad0010, #e2e3e5);
+  background: linear-gradient(90deg, #d9a526, #e2e3e5);
 }
 
 .dashboard-prod-sub-line {
@@ -2499,9 +2511,9 @@ body::after {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #242424, #2f2f2f);
+  background: linear-gradient(135deg, #172e45, #203d57);
   border: 1px solid var(--border-card);
-  color: var(--pepsi-blue-light, #df0016);
+  color: var(--pepsi-blue-light, #ffd568);
   font-size: 11px;
   font-weight: 800;
   display: grid;
@@ -2571,7 +2583,7 @@ body::after {
 .dashboard-text-link {
   padding: 0;
   border: 0;
-  color: var(--pepsi-blue-light, #df0016);
+  color: var(--pepsi-blue-light, #ffd568);
   background: transparent;
   cursor: pointer;
   font: inherit;
@@ -3305,13 +3317,13 @@ body::after {
 }
 
 .button-primary {
-  color: var(--text-pure);
+  color: var(--text-on-brand);
   background: var(--pepsi-blue-gradient);
   box-shadow: 0 4px 14px var(--pepsi-blue-glow);
 }
 
 .button-primary:hover:not(:disabled) {
-  background: linear-gradient(135deg, #df0016 0%, #ad0010 100%);
+  background: linear-gradient(135deg, #ffd568 0%, #d9a526 100%);
   box-shadow: 0 6px 20px rgba(var(--lm-primary-rgb), 0.45);
   transform: translateY(-1px);
 }
@@ -4266,7 +4278,7 @@ body::after {
   border: 1px solid var(--border-card);
   border-radius: 8px;
   color: var(--text-primary);
-  background: #111111;
+  background: #091827;
   font: inherit;
 }
 
@@ -5134,7 +5146,7 @@ dialog.credit-history-dialog {
 
 .table-actions .icon-button.primary-icon:hover,
 .icon-button.primary-icon:hover {
-  color: #ffffff;
+  color: var(--text-on-brand);
   background: var(--pepsi-blue);
   border-color: var(--pepsi-blue);
   box-shadow: 0 4px 14px var(--pepsi-blue-glow);
@@ -5576,7 +5588,7 @@ dialog.credit-history-dialog {
 .cart-qty-stepper {
   display: inline-flex;
   align-items: center;
-  background: #0b0b0b;
+  background: #061321;
   border: 1px solid rgba(55, 55, 55, 0.8);
   border-radius: 8px;
   overflow: hidden;
@@ -5661,7 +5673,7 @@ dialog.credit-history-dialog {
   height: 34px;
   padding: 0 8px 0 34px;
   color: var(--text-pure);
-  background: #0b0b0b;
+  background: #061321;
   border: 1px solid rgba(55, 55, 55, 0.8);
   border-radius: 8px;
   font-size: 12.5px;
@@ -5866,14 +5878,14 @@ dialog.credit-history-dialog {
 
 .dropdown-trigger:hover {
   border-color: rgba(var(--lm-primary-rgb), 0.4);
-  background: #111111;
+  background: #091827;
 }
 
 .dropdown-trigger:focus-visible,
 .custom-dropdown.open .dropdown-trigger {
   border-color: var(--pepsi-blue);
   box-shadow: 0 0 0 3px var(--pepsi-blue-glow);
-  background: #111111;
+  background: #091827;
 }
 
 .dropdown-selected-text {
@@ -5978,7 +5990,7 @@ dialog.credit-history-dialog {
 
 .dropdown-search-input:focus {
   border-color: var(--pepsi-blue);
-  background: #111111;
+  background: #091827;
   box-shadow: 0 0 0 2px var(--pepsi-blue-glow);
 }
 
@@ -6462,7 +6474,7 @@ input[type="date"]::-webkit-clear-button {
 /* Selected */
 .cal-day-cell.is-selected {
   background: var(--pepsi-blue-gradient) !important;
-  color: #ffffff !important;
+  color: var(--text-on-brand) !important;
   font-weight: 800 !important;
   box-shadow: 0 4px 14px var(--pepsi-blue-glow) !important;
   transform: scale(1.05);
@@ -6509,7 +6521,7 @@ input[type="date"]::-webkit-clear-button {
 .cal-month-cell.is-selected {
   background: var(--pepsi-blue-gradient);
   border-color: var(--pepsi-blue);
-  color: #ffffff;
+  color: var(--text-on-brand);
   font-weight: 700;
   box-shadow: 0 4px 12px var(--pepsi-blue-glow);
 }
@@ -7553,7 +7565,7 @@ input[type="radio"] {
 
 .staff-permission-option.is-checked .custom-checkbox,
 .staff-permission-option input[type="checkbox"]:checked + .custom-checkbox {
-  background: linear-gradient(135deg, #c90012 0%, #76000b 100%);
+  background: linear-gradient(135deg, #f2bd36 0%, #8c650e 100%);
   border-color: #e2e3e5;
   box-shadow: 0 0 12px rgba(var(--lm-primary-rgb), 0.6), 0 2px 4px rgba(0, 0, 0, 0.4);
   transform: scale(1);
@@ -8128,7 +8140,7 @@ input[type="radio"] {
   border: 1px solid var(--border-card);
   border-radius: 8px;
   color: var(--text-secondary);
-  background: #111111;
+  background: #091827;
   font-size: 13px;
   font-weight: 700;
   transition: all var(--transition-fast);
@@ -9365,9 +9377,9 @@ dialog.receipt-dialog {
 }
 
 .quarantine-filter-chip.active {
-  background: var(--color-primary, #c90012);
-  color: #ffffff;
-  border-color: var(--color-primary, #c90012);
+  background: var(--color-primary, #f2bd36);
+  color: var(--text-on-brand);
+  border-color: var(--color-primary, #f2bd36);
   box-shadow: 0 2px 8px rgba(var(--lm-primary-rgb), 0.35);
 }
 
@@ -9543,7 +9555,7 @@ dialog.receipt-dialog {
 
 .credit-progress-bar-fill {
   height: 100%;
-  background: linear-gradient(90deg, #c90012, #e2e3e5);
+  background: linear-gradient(90deg, #f2bd36, #e2e3e5);
   border-radius: 999px;
   transition: width 0.4s ease;
 }
@@ -9591,9 +9603,9 @@ dialog.receipt-dialog {
 }
 
 .credit-filter-chip.active {
-  background: var(--color-primary, #c90012);
-  color: #ffffff;
-  border-color: var(--color-primary, #c90012);
+  background: var(--color-primary, #f2bd36);
+  color: var(--text-on-brand);
+  border-color: var(--color-primary, #f2bd36);
   box-shadow: 0 2px 8px rgba(var(--lm-primary-rgb), 0.35);
 }
 
@@ -10113,7 +10125,7 @@ dialog.receipt-dialog {
 .input-with-icon input:focus {
   border-color: var(--pepsi-blue);
   box-shadow: 0 0 0 3px var(--pepsi-blue-glow);
-  background: #111111;
+  background: #091827;
 }
 
 .input-with-icon:focus-within .input-icon {
@@ -10168,7 +10180,7 @@ dialog.receipt-dialog {
 .input-with-prefix input:focus {
   border-color: var(--pepsi-blue);
   box-shadow: 0 0 0 3px var(--pepsi-blue-glow);
-  background: #111111;
+  background: #091827;
 }
 
 /* Password Input with Show/Hide Toggle Button */
@@ -10404,7 +10416,7 @@ dialog form input:not([type="checkbox"]):not([type="radio"]):hover,
 dialog form select:hover,
 dialog form textarea:hover {
   border-color: rgba(var(--lm-primary-rgb), 0.4);
-  background: #111111;
+  background: #091827;
 }
 
 .form-field-group input:not([type="checkbox"]):not([type="radio"]):focus,
@@ -10415,7 +10427,7 @@ dialog form select:focus,
 dialog form textarea:focus {
   border-color: var(--pepsi-blue);
   box-shadow: 0 0 0 3px var(--pepsi-blue-glow);
-  background: #111111;
+  background: #091827;
 }
 
 .form-field-group input:not([type="checkbox"]):not([type="radio"]):disabled,
@@ -10526,7 +10538,7 @@ dialog form .number-stepper input::placeholder {
 .number-stepper input:focus {
   border-color: var(--pepsi-blue);
   box-shadow: 0 0 0 3px var(--pepsi-blue-glow);
-  background: #111111;
+  background: #091827;
 }
 
 .number-stepper:focus-within .input-icon {
@@ -10572,7 +10584,7 @@ dialog form .number-stepper input::placeholder {
 }
 
 .stepper-btn:active {
-  color: #ffffff;
+  color: var(--text-on-brand);
   background: var(--pepsi-blue);
 }
 
@@ -10629,8 +10641,8 @@ dialog form .number-stepper input::placeholder {
 }
 
 .modal-save-btn {
-  color: #ffffff;
-  background: linear-gradient(135deg, #c90012 0%, #a6000f 100%);
+  color: var(--text-on-brand);
+  background: linear-gradient(135deg, #f2bd36 0%, #c18d18 100%);
   border: 1px solid rgba(var(--lm-silver-rgb), 0.3);
   box-shadow: 0 4px 16px rgba(var(--lm-primary-rgb), 0.4);
   min-height: 38px;
@@ -10642,7 +10654,7 @@ dialog form .number-stepper input::placeholder {
 }
 
 .modal-save-btn:hover:not(:disabled) {
-  background: linear-gradient(135deg, #df0016 0%, #ad0010 100%);
+  background: linear-gradient(135deg, #ffd568 0%, #d9a526 100%);
   box-shadow: 0 8px 25px rgba(var(--lm-primary-rgb), 0.6);
   transform: translateY(-1px);
 }
@@ -10989,7 +11001,7 @@ dialog.required-password-dialog .modal-actions {
 .sale-discount-field input#saleDiscount:focus {
   border-color: var(--pepsi-blue);
   box-shadow: 0 0 0 2px var(--pepsi-blue-glow);
-  background: #111111;
+  background: #091827;
 }
 
 /* Customer Section */
@@ -11055,7 +11067,7 @@ dialog.required-password-dialog .modal-actions {
 
 .sale-payment-card:hover {
   border-color: rgba(var(--lm-primary-rgb), 0.5);
-  background: #131313;
+  background: #0b1b2c;
 }
 
 .sale-payment-option input:checked + .sale-payment-card {
@@ -11223,7 +11235,7 @@ dialog.required-password-dialog .modal-actions {
 
 .sale-quick-exact-btn:hover {
   background: var(--pepsi-blue);
-  color: #ffffff;
+  color: var(--text-on-brand);
   box-shadow: 0 0 12px rgba(var(--lm-primary-rgb), 0.4);
   transform: translateY(-1px);
 }
@@ -11270,7 +11282,7 @@ dialog.required-password-dialog .modal-actions {
 .sale-tendered-input-wrap input#saleCashTendered:focus {
   border-color: var(--pepsi-blue);
   box-shadow: 0 0 0 3px var(--pepsi-blue-glow);
-  background: #111111;
+  background: #091827;
 }
 
 .sale-preset-row {
@@ -11983,7 +11995,7 @@ dialog.sale-return-dialog input[data-refund-amount]:focus,
 .sale-return-refund-item-field input[data-refund-amount]:focus {
   border-color: var(--pepsi-blue) !important;
   box-shadow: 0 0 0 3px var(--pepsi-blue-glow) !important;
-  background: #111111 !important;
+  background: #091827 !important;
 }
 
 .sale-return-line.is-selected {
@@ -12082,7 +12094,7 @@ dialog.sale-return-dialog input[data-sale-return-qty]:focus,
 dialog.sale-return-dialog input[data-replacement-qty]:focus {
   border-color: var(--pepsi-blue);
   box-shadow: 0 0 0 3px var(--pepsi-blue-glow);
-  background: #111111;
+  background: #091827;
 }
 
 dialog.sale-return-dialog input[data-sale-return-qty]:disabled {
@@ -13517,7 +13529,7 @@ dialog .return-item-group .sale-return-resolution-actions .resolve-btn {
     padding: 0 14px;
     height: 40px;
     min-height: 40px;
-    color: var(--text-pure);
+    color: var(--text-on-brand);
     background: var(--pepsi-blue-gradient);
     border: 1px solid rgba(255, 255, 255, 0.15);
     border-radius: 9px;
@@ -14710,7 +14722,7 @@ dialog .return-item-group .sale-return-resolution-actions .resolve-btn {
     font-size: 9.5px;
     font-weight: 800;
     letter-spacing: 0.8px;
-    color: #c90012;
+    color: #8c650e;
     text-transform: uppercase;
     display: block;
     margin-bottom: 2px;
@@ -14943,7 +14955,7 @@ dialog .return-item-group .sale-return-resolution-actions .resolve-btn {
   .tx-total-amount {
     font-size: 13px;
     font-weight: 800;
-    color: #c90012;
+    color: #8c650e;
     line-height: 1.1;
   }
 
@@ -15170,7 +15182,7 @@ dialog .return-item-group .sale-return-resolution-actions .resolve-btn {
   }
 
   .grand-total-val {
-    color: #c90012;
+    color: #8c650e;
     font-size: 15px;
     font-weight: 800;
     white-space: nowrap;
@@ -15454,7 +15466,7 @@ dialog .return-item-group .sale-return-resolution-actions .resolve-btn {
 }
 
 .pagination-page-btn.is-active {
-  color: #ffffff;
+  color: var(--text-on-brand);
   background: var(--pepsi-blue-gradient);
   border-color: var(--pepsi-blue);
   box-shadow: 0 2px 8px var(--pepsi-blue-glow);

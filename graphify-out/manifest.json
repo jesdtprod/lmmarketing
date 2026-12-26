@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "service-worker.js": {
-    "mtime": 1797838161.8442822,
-    "seen": 1797838252.6965628,
-    "ast_hash": "35537275a50269ca897349a58f264e91",
+    "mtime": 1798254544.5943913,
+    "seen": 1798254549.0935965,
+    "ast_hash": "055f9d44539eb5196439385db1c29801",
     "semantic_hash": ""
   },
   "supabase-config.js": {
@@ -342,9 +342,9 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1797838161.828328,
-    "seen": 1797838252.6995637,
-    "ast_hash": "9d0e85d5b45fc471628ae47a1b1297f5",
+    "mtime": 1798254544.580359,
+    "seen": 1798254549.0979142,
+    "ast_hash": "6f0cbf0105a9f73f645f9d766bebbf1a",
     "semantic_hash": ""
   },
   "report.html": {
