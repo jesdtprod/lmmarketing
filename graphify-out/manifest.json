@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "service-worker.js": {
-    "mtime": 1798254544.5943913,
-    "seen": 1798254549.0935965,
-    "ast_hash": "055f9d44539eb5196439385db1c29801",
+    "mtime": 1798254899.4856422,
+    "seen": 1798254967.4783547,
+    "ast_hash": "264b905bd9465ff7388ccd5b7c8d7798",
     "semantic_hash": ""
   },
   "supabase-config.js": {
@@ -342,15 +342,15 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1798254544.580359,
-    "seen": 1798254549.0979142,
-    "ast_hash": "6f0cbf0105a9f73f645f9d766bebbf1a",
+    "mtime": 1798254899.4563024,
+    "seen": 1798254967.5036793,
+    "ast_hash": "4759ac84314282668b5ab2d87f96feb6",
     "semantic_hash": ""
   },
   "report.html": {
-    "mtime": 1797838161.812328,
-    "seen": 1797838252.6995637,
-    "ast_hash": "0f7577879a55a38660f0cdda44f29465",
+    "mtime": 1798254899.4680815,
+    "seen": 1798254967.5036793,
+    "ast_hash": "bd585cf25da6a589ba81b279efe4d79a",
     "semantic_hash": ""
   },
   "favicon.svg": {
